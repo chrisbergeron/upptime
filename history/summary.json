@@ -4,20 +4,21 @@
     "url": "https://chrisbergeron.com",
     "icon": "https://icons.duckduckgo.com/ip3/chrisbergeron.com.ico",
     "slug": "chris-bergeron-s-tech-blog",
-    "status": "up",
-    "uptime": "99.44%",
-    "uptimeDay": "100.00%",
+    "status": "down",
+    "uptime": "99.45%",
+    "uptimeDay": "99.98%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.98%",
-    "time": 254,
-    "timeDay": 64,
-    "timeWeek": 193,
-    "timeMonth": 228,
-    "timeYear": 265,
+    "time": 259,
+    "timeDay": 1341,
+    "timeWeek": 482,
+    "timeMonth": 305,
+    "timeYear": 272,
     "dailyMinutesDown": {
       "2026-03-11": 46,
-      "2026-06-11": 82
+      "2026-06-11": 82,
+      "2026-12-21": 0
     }
   },
   {
@@ -33,7 +34,7 @@
     "uptimeYear": "99.98%",
     "time": 440,
     "timeDay": 372,
-    "timeWeek": 403,
+    "timeWeek": 394,
     "timeMonth": 489,
     "timeYear": 466,
     "dailyMinutesDown": {
